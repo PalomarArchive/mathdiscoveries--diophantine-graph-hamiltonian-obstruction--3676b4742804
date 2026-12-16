@@ -1,0 +1,38 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
+  "files": [
+    {
+      "path": "DiophantineGraphHamiltonianObstruction/fidelity.json",
+      "source_sha256": "b69ada12d96e758c9971be33721ae1ed25c312476edc7876c53048b5ba78bd0d",
+      "source_lines": 135,
+      "reader_sha256": "1ecb7cd51bf455518e13250bb0b1940ec2541ad12f2f1ec381da550393fc3232",
+      "reader_lines": 109,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "DiophantineGraphHamiltonianObstruction/receipt.json",
+      "source_sha256": "f298a384888d1349b60b2e535558cadf4ee55025677c26f9a6fbf00c43944711",
+      "source_lines": 683,
+      "reader_sha256": "2ec12a3735de6c45c4c8bd9e4cefb91a7176fdf92a2815150315627410ffcdb4",
+      "reader_lines": 586,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "53e98cb9c4fb6891efe7df38f9227332580b0f00a04ce5309c1b4afc8a580561",
+      "source_lines": 42,
+      "reader_sha256": "2163923e73593c83466312b2ca8c853ec860dabafe9fcf9da8a6a5459a186909",
+      "reader_lines": 44,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "192ff17f65e9075532699bb7812846e7f6da9d5962751722042a110e24e9380a",
+      "source_lines": 157,
+      "reader_sha256": "385bcbab5191893dd44807ba46f4139d3666efcd9df152eb620123fc42ed04ba",
+      "reader_lines": 157,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

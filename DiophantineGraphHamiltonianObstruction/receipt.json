@@ -1,0 +1,586 @@
+{
+  "status": "PASS",
+  "verify_file": "DiophantineGraphHamiltonianObstruction/Verify.lean",
+  "print_axioms_statements": 6,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "DiophantineGraphHamiltonianObstruction.diophEdge_mod_four_eight",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "DiophantineGraphHamiltonianObstruction.exponent_prime_and_mod_twelve",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 65,
+      "kind": "nat_truncating_sub",
+      "declaration": "DiophantineGraphHamiltonianObstruction.exponent_prime_and_mod_twelve",
+      "snippet": "(hp1 : Nat.Prime (2 ^ p - 1)) (hp2 : Nat.Prime (2 ^ p + 3)) :",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 50,
+      "kind": "nat_truncating_sub",
+      "declaration": "DiophantineGraphHamiltonianObstruction.neighbors_of_pow_two_succ_succ",
+      "snippet": "b = 2 ^ p - 1 ∨ b = 2 ^ p + 1 ∨ b = 2 ^ (p + 2) - 2",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 60,
+      "kind": "nat_truncating_sub",
+      "declaration": "DiophantineGraphHamiltonianObstruction.no_hamiltonian_path_of_prime_pair",
+      "snippet": "(hp1 : Nat.Prime (2 ^ p - 1)) (hp2 : Nat.Prime (2 ^ p + 3)) :",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "DiophantineGraphHamiltonianObstruction.odd_neighbors_of_prime_q",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 54,
+      "kind": "nat_truncating_sub",
+      "declaration": "DiophantineGraphHamiltonianObstruction.odd_neighbors_of_prime_q",
+      "snippet": "(hq : Nat.Prime q) (hqv : q = 2 ^ p - 1 ∨ q = 2 ^ p + 3)",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 6,
+    "exact_lean_claims": 6,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 6,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "DiophantineGraphHamiltonianObstruction",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "DiophantineGraphHamiltonianObstruction/Sanity.lean",
+  "source_files": 5,
+  "sources_sha256": "96b1b0903ff3b245ada808efa1299f64b4a3abaf57dd70ebda6e56f4979463c6",
+  "per_file_sha256": {
+    "DiophantineGraphHamiltonianObstruction.lean": "ad55d8f599e640486d1645cf95dcbd61d443e46e1f2abf72f62cbae65d6968d9",
+    "DiophantineGraphHamiltonianObstruction/Defs.lean": "deea80d81edcf86037e6d66416a0451343d110bc0696114a717a351006b5ad6d",
+    "DiophantineGraphHamiltonianObstruction/Main.lean": "6c3685c49c3e15a46b7344efea7f4af9668645dd64f875c006fed28371c7bd8f",
+    "DiophantineGraphHamiltonianObstruction/Sanity.lean": "c3312c95630b2fb1ddeffd6c52546640e1d314b5a7ffdd1bb8daecafd14285af",
+    "DiophantineGraphHamiltonianObstruction/Verify.lean": "b4c2660c79503f0eb323a93a8b89dedff1ab2afd2b14d80847b5d5a2c844d10d"
+  },
+  "inputs_sha256": {
+    "DiophantineGraphHamiltonianObstruction/Verify.lean": "b4c2660c79503f0eb323a93a8b89dedff1ab2afd2b14d80847b5d5a2c844d10d",
+    "DiophantineGraphHamiltonianObstruction.lean": "ad55d8f599e640486d1645cf95dcbd61d443e46e1f2abf72f62cbae65d6968d9",
+    "DiophantineGraphHamiltonianObstruction/Defs.lean": "deea80d81edcf86037e6d66416a0451343d110bc0696114a717a351006b5ad6d",
+    "DiophantineGraphHamiltonianObstruction/Main.lean": "6c3685c49c3e15a46b7344efea7f4af9668645dd64f875c006fed28371c7bd8f",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "819759100f9f83100bdf39159497e09faa7f77870cfc31d57316153c1ca90980"
+  },
+  "per_file_code_signatures": {
+    "DiophantineGraphHamiltonianObstruction.lean": {
+      "code_sha256": "049179ce2410062fd2f7a1bb582af80d27bb4e76bf7091ae3a3b6627ff34141f",
+      "code_lines": 3,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DiophantineGraphHamiltonianObstruction/Defs.lean": {
+      "code_sha256": "14c89b098580d8218114c9f7c3761835dc56b4a118a5b205c7a19ad531233d9c",
+      "code_lines": 14,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "decl_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DiophantineGraphHamiltonianObstruction/Main.lean": {
+      "code_sha256": "a1223b38d86cf839471ad271396b94dc4e5629834cd9e7972ddc885d08b9a279",
+      "code_lines": 798,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DiophantineGraphHamiltonianObstruction/Sanity.lean": {
+      "code_sha256": "614819b99d1cf23a3739558dc5d38ec8159fa177642d4393c11f6328721d03ef",
+      "code_lines": 56,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          27,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DiophantineGraphHamiltonianObstruction/Verify.lean": {
+      "code_sha256": "a0d3c84f3ea85f0eec2ab39412b9644616cf7497ff453decf0c6b6ad8a0f9d1e",
+      "code_lines": 8,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "819759100f9f83100bdf39159497e09faa7f77870cfc31d57316153c1ca90980",
+    "lakefile.toml": "a8a39155a8613b773d769170f94c603e00c01cbba6f56e01fe80c7af7d01660f"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "DiophantineGraphHamiltonianObstruction.Sanity.diophEdge_mod_four_eight_nonvacuous",
+      "DiophantineGraphHamiltonianObstruction.Sanity.isHamiltonianPath_pos",
+      "DiophantineGraphHamiltonianObstruction.Sanity.hasHamiltonianPath_pos",
+      "DiophantineGraphHamiltonianObstruction.Sanity.neighbors_of_pow_two_succ_succ_nonvacuous",
+      "DiophantineGraphHamiltonianObstruction.Sanity.diophEdge_pos",
+      "DiophantineGraphHamiltonianObstruction.Sanity.exponent_prime_and_mod_twelve_nonvacuous",
+      "DiophantineGraphHamiltonianObstruction.Sanity.hasHamiltonianPath_neg",
+      "DiophantineGraphHamiltonianObstruction.Sanity.diophEdge_neg",
+      "DiophantineGraphHamiltonianObstruction.Sanity.isHamiltonianPath_neg",
+      "DiophantineGraphHamiltonianObstruction.Sanity.no_hamiltonian_path_of_prime_pair_nonvacuous",
+      "DiophantineGraphHamiltonianObstruction.Sanity.odd_neighbors_of_prime_q_nonvacuous"
+    ],
+    "nonvacuous_witnesses": 5,
+    "positive_tests": 3,
+    "negative_tests": 3,
+    "errors": []
+  },
+  "declarations_verified": 6,
+  "axioms_stdout_sha256": "97982d6e6ee2bbb1274b203d96c27d1cd35d62394b0cc10531dfb18746bf5fe6",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "DiophantineGraphHamiltonianObstruction.diophEdge_mod_four_eight": "∀ {a b : Nat},   DiophantineGraphHamiltonianObstruction.DiophEdge a b →     And (Eq (instHMod.hMod a 4) 2 → Eq (instHMod.hMod b 4) 0)       (And (Eq (instHMod.hMod a 2) 1 → Eq (instHMod.hMod b 2) 0 → Nat.instDvd.dvd 8 b)         (Eq (instHMod.hMod a 2) 1 →           Eq (instHMod.hMod b 2) 1 →             Or (And (Eq (instHMod.hMod a 4) 1) (Eq (instHMod.hMod b 4) 3))               (And (Eq (instHMod.hMod a 4) 3) (Eq (instHMod.hMod b 4) 1))))",
+      "DiophantineGraphHamiltonianObstruction.neighbors_of_pow_two_succ_succ": "∀ {p b : Nat},   instLENat.le 2 p →     instLENat.le 1 b →       instLENat.le b (instHAdd.hAdd (instHPow.hPow 2 (instHAdd.hAdd p 2)) 1) →         Iff (DiophantineGraphHamiltonianObstruction.DiophEdge (instHPow.hPow 2 (instHAdd.hAdd p 2)) b)           (Or (Eq b (instHSub.hSub (instHPow.hPow 2 p) 1))             (Or (Eq b (instHAdd.hAdd (instHPow.hPow 2 p) 1))               (Eq b (instHSub.hSub (instHPow.hPow 2 (instHAdd.hAdd p 2)) 2))))",
+      "DiophantineGraphHamiltonianObstruction.odd_neighbors_of_prime_q": "∀ {p q b : Nat},   instLENat.le 2 p →     Nat.Prime q →       Or (Eq q (instHSub.hSub (instHPow.hPow 2 p) 1)) (Eq q (instHAdd.hAdd (instHPow.hPow 2 p) 3)) →         instLENat.le 1 b →           instLENat.le b (instHAdd.hAdd (instHPow.hPow 2 (instHAdd.hAdd p 2)) 1) →             Eq (instHMod.hMod b 2) 1 →               Iff (DiophantineGraphHamiltonianObstruction.DiophEdge q b)                 (Or (Eq b (instHSub.hSub q 2)) (Eq b (instHAdd.hAdd q 2)))",
+      "DiophantineGraphHamiltonianObstruction.no_hamiltonian_path_of_prime_pair": "∀ {p : Nat},   instLENat.le 2 p →     Nat.Prime (instHSub.hSub (instHPow.hPow 2 p) 1) →       Nat.Prime (instHAdd.hAdd (instHPow.hPow 2 p) 3) →         Not           (DiophantineGraphHamiltonianObstruction.HasHamiltonianPath             (instHAdd.hAdd (instHPow.hPow 2 (instHAdd.hAdd p 2)) 1))",
+      "DiophantineGraphHamiltonianObstruction.exponent_prime_and_mod_twelve": "∀ {p : Nat},   instLTNat.lt 3 p →     Nat.Prime (instHSub.hSub (instHPow.hPow 2 p) 1) →       Nat.Prime (instHAdd.hAdd (instHPow.hPow 2 p) 3) → And (Nat.Prime p) (Eq (instHMod.hMod p 12) 7)",
+      "DiophantineGraphHamiltonianObstruction.no_hamiltonian_path_17_33_513": "And (Not (DiophantineGraphHamiltonianObstruction.HasHamiltonianPath 17))   (And (Not (DiophantineGraphHamiltonianObstruction.HasHamiltonianPath 33))     (Not (DiophantineGraphHamiltonianObstruction.HasHamiltonianPath 513)))"
+    },
+    "verify_axiom_queries_count": 6,
+    "trusted_definition_surface": [
+      "DiophantineGraphHamiltonianObstruction.DiophEdge (DiophantineGraphHamiltonianObstruction.Defs)",
+      "DiophantineGraphHamiltonianObstruction.HasHamiltonianPath (DiophantineGraphHamiltonianObstruction.Defs)",
+      "DiophantineGraphHamiltonianObstruction.IsHamiltonianPath (DiophantineGraphHamiltonianObstruction.Defs)"
+    ],
+    "custom_definition_count": 3,
+    "spec_comparator_checked": 9,
+    "spec_comparator_theorems_checked": 6,
+    "spec_comparator_definitions_checked": 3,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "DiophantineGraphHamiltonianObstruction.diophEdge_mod_four_eight": "∀ {a b : ℕ}, DiophantineGraphHamiltonianObstruction.DiophEdge a b → (a % 4 = 2 → b % 4 = 0) ∧ (a % 2 = 1 → b % 2 = 0 → 8 ∣ b) ∧ (a % 2 = 1 → b % 2 = 1 → a % 4 = 1 ∧ b % 4 = 3 ∨ a % 4 = 3 ∧ b % 4 = 1)",
+      "DiophantineGraphHamiltonianObstruction.neighbors_of_pow_two_succ_succ": "∀ {p b : ℕ}, 2 ≤ p → 1 ≤ b → b ≤ 2 ^ (p + 2) + 1 → (DiophantineGraphHamiltonianObstruction.DiophEdge (2 ^ (p + 2)) b ↔ b = 2 ^ p - 1 ∨ b = 2 ^ p + 1 ∨ b = 2 ^ (p + 2) - 2)",
+      "DiophantineGraphHamiltonianObstruction.odd_neighbors_of_prime_q": "∀ {p q b : ℕ}, 2 ≤ p → Nat.Prime q → q = 2 ^ p - 1 ∨ q = 2 ^ p + 3 → 1 ≤ b → b ≤ 2 ^ (p + 2) + 1 → b % 2 = 1 → (DiophantineGraphHamiltonianObstruction.DiophEdge q b ↔ b = q - 2 ∨ b = q + 2)",
+      "DiophantineGraphHamiltonianObstruction.no_hamiltonian_path_of_prime_pair": "∀ {p : ℕ}, 2 ≤ p → Nat.Prime (2 ^ p - 1) → Nat.Prime (2 ^ p + 3) → ¬DiophantineGraphHamiltonianObstruction.HasHamiltonianPath (2 ^ (p + 2) + 1)",
+      "DiophantineGraphHamiltonianObstruction.exponent_prime_and_mod_twelve": "∀ {p : ℕ}, 3 < p → Nat.Prime (2 ^ p - 1) → Nat.Prime (2 ^ p + 3) → Nat.Prime p ∧ p % 12 = 7",
+      "DiophantineGraphHamiltonianObstruction.no_hamiltonian_path_17_33_513": "¬DiophantineGraphHamiltonianObstruction.HasHamiltonianPath 17 ∧ ¬DiophantineGraphHamiltonianObstruction.HasHamiltonianPath 33 ∧ ¬DiophantineGraphHamiltonianObstruction.HasHamiltonianPath 513"
+    },
+    "statement_sha256": {
+      "DiophantineGraphHamiltonianObstruction.diophEdge_mod_four_eight": "a4e2d14448ebebc24b851a674b0b49dc3bb2b87cbd407967ae928d7fb4ff68b9",
+      "DiophantineGraphHamiltonianObstruction.neighbors_of_pow_two_succ_succ": "39760af1882d1256098f1b2411f4dc9360ea8b83faca57cc923dd3efcd2926c2",
+      "DiophantineGraphHamiltonianObstruction.odd_neighbors_of_prime_q": "209aea299a1774f90739e5718ebf2256ab06aa95a707a81d6ca6d8b8f1640a69",
+      "DiophantineGraphHamiltonianObstruction.no_hamiltonian_path_of_prime_pair": "95c09f277d844e146c3997764c6fabfae33366f5442c30bdbcae7524094b175b",
+      "DiophantineGraphHamiltonianObstruction.exponent_prime_and_mod_twelve": "486db4904094a0d34c70d50dbec17d1e19ba66c14f501f2398db59d4fd930dec",
+      "DiophantineGraphHamiltonianObstruction.no_hamiltonian_path_17_33_513": "f6664ebe03eb72e98e9c28d7e5275f12b401e271b3fafa8e3b58b053d0a2e4d3"
+    },
+    "binders": {
+      "DiophantineGraphHamiltonianObstruction.diophEdge_mod_four_eight": 3,
+      "DiophantineGraphHamiltonianObstruction.neighbors_of_pow_two_succ_succ": 5,
+      "DiophantineGraphHamiltonianObstruction.odd_neighbors_of_prime_q": 9,
+      "DiophantineGraphHamiltonianObstruction.no_hamiltonian_path_of_prime_pair": 4,
+      "DiophantineGraphHamiltonianObstruction.exponent_prime_and_mod_twelve": 4,
+      "DiophantineGraphHamiltonianObstruction.no_hamiltonian_path_17_33_513": 0
+    },
+    "witness_coverage": {
+      "DiophantineGraphHamiltonianObstruction.diophEdge_mod_four_eight": "required",
+      "DiophantineGraphHamiltonianObstruction.neighbors_of_pow_two_succ_succ": "required",
+      "DiophantineGraphHamiltonianObstruction.odd_neighbors_of_prime_q": "required",
+      "DiophantineGraphHamiltonianObstruction.no_hamiltonian_path_of_prime_pair": "required",
+      "DiophantineGraphHamiltonianObstruction.exponent_prime_and_mod_twelve": "required",
+      "DiophantineGraphHamiltonianObstruction.no_hamiltonian_path_17_33_513": "inapplicable"
+    },
+    "nonvacuity": {
+      "DiophantineGraphHamiltonianObstruction.diophEdge_mod_four_eight": "∃ (a : ℕ), ∃ (b : ℕ), ∃ (h : DiophantineGraphHamiltonianObstruction.DiophEdge a b), True",
+      "DiophantineGraphHamiltonianObstruction.neighbors_of_pow_two_succ_succ": "∃ (p : ℕ), ∃ (b : ℕ), ∃ (hp : 2 ≤ p), ∃ (hb1 : 1 ≤ b), ∃ (hbN : b ≤ 2 ^ (p + 2) + 1), True",
+      "DiophantineGraphHamiltonianObstruction.odd_neighbors_of_prime_q": "∃ (p : ℕ), ∃ (q : ℕ), ∃ (b : ℕ), ∃ (hp : 2 ≤ p), ∃ (hq : Nat.Prime q), ∃ (hqv : q = 2 ^ p - 1 ∨ q = 2 ^ p + 3), ∃ (hb1 : 1 ≤ b), ∃ (hbN : b ≤ 2 ^ (p + 2) + 1), ∃ (hbodd : b % 2 = 1), True",
+      "DiophantineGraphHamiltonianObstruction.no_hamiltonian_path_of_prime_pair": "∃ (p : ℕ), ∃ (hp : 2 ≤ p), ∃ (hp1 : Nat.Prime (2 ^ p - 1)), ∃ (hp2 : Nat.Prime (2 ^ p + 3)), True",
+      "DiophantineGraphHamiltonianObstruction.exponent_prime_and_mod_twelve": "∃ (p : ℕ), ∃ (hp : 3 < p), ∃ (hp1 : Nat.Prime (2 ^ p - 1)), ∃ (hp2 : Nat.Prime (2 ^ p + 3)), True",
+      "DiophantineGraphHamiltonianObstruction.no_hamiltonian_path_17_33_513": "True"
+    },
+    "witnesses": {
+      "DiophantineGraphHamiltonianObstruction.diophEdge_mod_four_eight": [
+        "DiophantineGraphHamiltonianObstruction.Sanity.diophEdge_mod_four_eight_nonvacuous"
+      ],
+      "DiophantineGraphHamiltonianObstruction.exponent_prime_and_mod_twelve": [
+        "DiophantineGraphHamiltonianObstruction.Sanity.exponent_prime_and_mod_twelve_nonvacuous"
+      ],
+      "DiophantineGraphHamiltonianObstruction.neighbors_of_pow_two_succ_succ": [
+        "DiophantineGraphHamiltonianObstruction.Sanity.neighbors_of_pow_two_succ_succ_nonvacuous"
+      ],
+      "DiophantineGraphHamiltonianObstruction.no_hamiltonian_path_17_33_513": [],
+      "DiophantineGraphHamiltonianObstruction.no_hamiltonian_path_of_prime_pair": [
+        "DiophantineGraphHamiltonianObstruction.Sanity.no_hamiltonian_path_of_prime_pair_nonvacuous"
+      ],
+      "DiophantineGraphHamiltonianObstruction.odd_neighbors_of_prime_q": [
+        "DiophantineGraphHamiltonianObstruction.Sanity.odd_neighbors_of_prime_q_nonvacuous"
+      ]
+    },
+    "surface": [
+      "DiophantineGraphHamiltonianObstruction.DiophEdge",
+      "DiophantineGraphHamiltonianObstruction.HasHamiltonianPath",
+      "DiophantineGraphHamiltonianObstruction.IsHamiltonianPath"
+    ],
+    "domain_model_surface": [
+      "DiophantineGraphHamiltonianObstruction.DiophEdge",
+      "DiophantineGraphHamiltonianObstruction.HasHamiltonianPath",
+      "DiophantineGraphHamiltonianObstruction.IsHamiltonianPath"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "DiophantineGraphHamiltonianObstruction.diophEdge_mod_four_eight",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "DiophantineGraphHamiltonianObstruction.exponent_prime_and_mod_twelve",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "DiophantineGraphHamiltonianObstruction.exponent_prime_and_mod_twelve",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "DiophantineGraphHamiltonianObstruction.neighbors_of_pow_two_succ_succ",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "DiophantineGraphHamiltonianObstruction.no_hamiltonian_path_of_prime_pair",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "DiophantineGraphHamiltonianObstruction.odd_neighbors_of_prime_q",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "DiophantineGraphHamiltonianObstruction.odd_neighbors_of_prime_q",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DiophantineGraphHamiltonianObstruction.DiophEdge"
+        ],
+        "name": "DiophantineGraphHamiltonianObstruction.Sanity.diophEdge_mod_four_eight_nonvacuous",
+        "statement": "∃ (a : ℕ) (b : ℕ) (_ : DiophantineGraphHamiltonianObstruction.DiophEdge a b), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DiophantineGraphHamiltonianObstruction.IsHamiltonianPath"
+        ],
+        "name": "DiophantineGraphHamiltonianObstruction.Sanity.isHamiltonianPath_pos",
+        "statement": "DiophantineGraphHamiltonianObstruction.IsHamiltonianPath 1 fun (x : Fin 1) => 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DiophantineGraphHamiltonianObstruction.HasHamiltonianPath"
+        ],
+        "name": "DiophantineGraphHamiltonianObstruction.Sanity.hasHamiltonianPath_pos",
+        "statement": "DiophantineGraphHamiltonianObstruction.HasHamiltonianPath 1"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "DiophantineGraphHamiltonianObstruction.Sanity.neighbors_of_pow_two_succ_succ_nonvacuous",
+        "statement": "∃ (p : ℕ) (b : ℕ) (_ : 2 ≤ p) (_ : 1 ≤ b) (_ : b ≤ 2 ^ (p + 2) + 1), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DiophantineGraphHamiltonianObstruction.DiophEdge"
+        ],
+        "name": "DiophantineGraphHamiltonianObstruction.Sanity.diophEdge_pos",
+        "statement": "DiophantineGraphHamiltonianObstruction.DiophEdge 1 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "DiophantineGraphHamiltonianObstruction.Sanity.exponent_prime_and_mod_twelve_nonvacuous",
+        "statement": "∃ (p : ℕ) (_ : 3 < p) (_ : Nat.Prime (2 ^ p - 1)) (_ : Nat.Prime (2 ^ p + 3)), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DiophantineGraphHamiltonianObstruction.HasHamiltonianPath"
+        ],
+        "name": "DiophantineGraphHamiltonianObstruction.Sanity.hasHamiltonianPath_neg",
+        "statement": "¬DiophantineGraphHamiltonianObstruction.HasHamiltonianPath 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DiophantineGraphHamiltonianObstruction.DiophEdge"
+        ],
+        "name": "DiophantineGraphHamiltonianObstruction.Sanity.diophEdge_neg",
+        "statement": "¬DiophantineGraphHamiltonianObstruction.DiophEdge 1 2"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DiophantineGraphHamiltonianObstruction.IsHamiltonianPath"
+        ],
+        "name": "DiophantineGraphHamiltonianObstruction.Sanity.isHamiltonianPath_neg",
+        "statement": "¬DiophantineGraphHamiltonianObstruction.IsHamiltonianPath 2 fun (x : Fin 2) => 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "DiophantineGraphHamiltonianObstruction.Sanity.no_hamiltonian_path_of_prime_pair_nonvacuous",
+        "statement": "∃ (p : ℕ) (_ : 2 ≤ p) (_ : Nat.Prime (2 ^ p - 1)) (_ : Nat.Prime (2 ^ p + 3)), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "DiophantineGraphHamiltonianObstruction.Sanity.odd_neighbors_of_prime_q_nonvacuous",
+        "statement": "∃ (p : ℕ) (q : ℕ) (b : ℕ) (_ : 2 ≤ p) (_ : Nat.Prime q) (_ : q = 2 ^ p - 1 ∨ q = 2 ^ p + 3) (_ : 1 ≤ b) (_ : b ≤ 2 ^ (p + 2) + 1) (_ : b % 2 = 1), True"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "DiophantineGraphHamiltonianObstruction.Sanity.diophEdge_pos",
+        "DiophantineGraphHamiltonianObstruction.Sanity.hasHamiltonianPath_pos",
+        "DiophantineGraphHamiltonianObstruction.Sanity.isHamiltonianPath_pos"
+      ],
+      "negative": [
+        "DiophantineGraphHamiltonianObstruction.Sanity.diophEdge_neg",
+        "DiophantineGraphHamiltonianObstruction.Sanity.hasHamiltonianPath_neg",
+        "DiophantineGraphHamiltonianObstruction.Sanity.isHamiltonianPath_neg"
+      ]
+    }
+  }
+}

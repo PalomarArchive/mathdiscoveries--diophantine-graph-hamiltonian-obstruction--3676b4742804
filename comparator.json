@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "DiophantineGraphHamiltonianObstruction.diophEdge_mod_four_eight",
+    "DiophantineGraphHamiltonianObstruction.neighbors_of_pow_two_succ_succ",
+    "DiophantineGraphHamiltonianObstruction.odd_neighbors_of_prime_q",
+    "DiophantineGraphHamiltonianObstruction.no_hamiltonian_path_of_prime_pair",
+    "DiophantineGraphHamiltonianObstruction.exponent_prime_and_mod_twelve",
+    "DiophantineGraphHamiltonianObstruction.no_hamiltonian_path_17_33_513"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

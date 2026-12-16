@@ -1,0 +1,16 @@
+'DiophantineGraphHamiltonianObstruction.diophEdge_mod_four_eight' depends on axioms: [propext, Quot.sound]
+'DiophantineGraphHamiltonianObstruction.neighbors_of_pow_two_succ_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiophantineGraphHamiltonianObstruction.odd_neighbors_of_prime_q' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiophantineGraphHamiltonianObstruction.no_hamiltonian_path_of_prime_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiophantineGraphHamiltonianObstruction.exponent_prime_and_mod_twelve' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DiophantineGraphHamiltonianObstruction.no_hamiltonian_path_17_33_513' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

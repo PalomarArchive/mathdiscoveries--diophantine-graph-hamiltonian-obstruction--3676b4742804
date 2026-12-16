@@ -1,0 +1,109 @@
+{
+  "schema_version": 2,
+  "sources_sha256": "96b1b0903ff3b245ada808efa1299f64b4a3abaf57dd70ebda6e56f4979463c6",
+  "footgun_signoffs": [
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "DiophantineGraphHamiltonianObstruction.exponent_prime_and_mod_twelve",
+      "justification": "Natural truncating subtraction cannot truncate under this statement's hypotheses: 2^p - 1 with 2^p >= 1 for every p, so 2^p - 1 equals the integer value 2^p - 1; the informal statement uses the same integer."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "DiophantineGraphHamiltonianObstruction.neighbors_of_pow_two_succ_succ",
+      "justification": "Natural truncating subtraction cannot truncate under this statement's hypotheses: 2 <= p gives 2^p >= 4 and 2^(p+2) >= 16, so 2^p - 1 >= 3 and 2^(p+2) - 2 >= 14 are the integer values named in the informal neighbour set."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "DiophantineGraphHamiltonianObstruction.no_hamiltonian_path_of_prime_pair",
+      "justification": "Natural truncating subtraction cannot truncate under this statement's hypotheses: 2 <= p gives 2^p - 1 >= 3, the integer value; the hypothesis Nat.Prime (2^p - 1) is the informal primality hypothesis."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "DiophantineGraphHamiltonianObstruction.odd_neighbors_of_prime_q",
+      "justification": "Natural truncating subtraction cannot truncate under this statement's hypotheses: 2 <= p gives 2^p - 1 >= 3, and in either case q >= 3, so q - 2 >= 1 in the conclusion is the integer value; q + 2 <= 2^p + 5 <= 2^(p+2) + 1 keeps both named neighbours in range."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "DiophantineGraphHamiltonianObstruction.diophEdge_mod_four_eight",
+      "justification": "Every Nat % here has a bare variable a or b (a natural, never a subtraction or other compound term) as left operand and a nonzero literal modulus 2 or 4, so % 0 cannot arise and x % m is the least nonnegative residue of x mod m. Hence a % 4 = 2 is a = 2 (mod 4), a % 2 = 1 is a odd, b % 2 = 0 is b even, b % 2 = 1 is b odd, and (a % 4 = 1 and b % 4 = 3) or (a % 4 = 3 and b % 4 = 1) is \"one is 1 mod 4 and the other 3 mod 4\": exactly the residues in the informal claim ledger C1 (i)-(iii), which quantifies over the same naturals."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "DiophantineGraphHamiltonianObstruction.exponent_prime_and_mod_twelve",
+      "justification": "The single Nat % is p % 12 = 7 with p a bare natural variable and nonzero literal modulus 12, so % 0 cannot arise and p % 12 is the least nonnegative residue; for a natural p, p % 12 = 7 is exactly p = 7 (mod 12) as stated in the informal claim ledger C5. The only subtraction (2^p - 1) sits in a hypothesis, not in a % operand."
+    },
+    {
+      "kind": "modulo_operator",
+      "declaration": "DiophantineGraphHamiltonianObstruction.odd_neighbors_of_prime_q",
+      "justification": "The single Nat % is the hypothesis b % 2 = 1 with b a bare natural variable and nonzero literal modulus 2, so % 0 cannot arise and b % 2 = 1 holds exactly when b is odd, the \"odd b\" of the informal claim ledger C3. The subtractions 2^p - 1 and q - 2 are not % operands."
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "C1",
+      "lean_theorem": "DiophantineGraphHamiltonianObstruction.diophEdge_mod_four_eight",
+      "lean_statement_sha256": "a4e2d14448ebebc24b851a674b0b49dc3bb2b87cbd407967ae928d7fb4ff68b9",
+      "nonvacuous_witness": "DiophantineGraphHamiltonianObstruction.Sanity.diophEdge_mod_four_eight_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "role": "supporting",
+      "is_main": false,
+      "informal_statement": "For all `a, b : ℕ` with `DiophEdge a b`: (i) if `a ≡ 2 (mod 4)`, then `b ≡ 0 (mod 4)`; (ii) if `a` is odd and `b` is even, then `8 ∣ b`; and (iii) if both `a` and `b` are odd, then one is `1 (mod 4)` and the other is `3 (mod 4)`."
+    },
+    {
+      "claim_id": "C2",
+      "lean_theorem": "DiophantineGraphHamiltonianObstruction.neighbors_of_pow_two_succ_succ",
+      "lean_statement_sha256": "39760af1882d1256098f1b2411f4dc9360ea8b83faca57cc923dd3efcd2926c2",
+      "nonvacuous_witness": "DiophantineGraphHamiltonianObstruction.Sanity.neighbors_of_pow_two_succ_succ_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "role": "supporting",
+      "is_main": false,
+      "informal_statement": "For every `p ≥ 2` and `1 ≤ b ≤ 2^(p+2) + 1`, `DiophEdge (2^(p+2)) b` holds if and only if `b ∈ {2^p - 1, 2^p + 1, 2^(p+2) - 2}`."
+    },
+    {
+      "claim_id": "C3",
+      "lean_theorem": "DiophantineGraphHamiltonianObstruction.odd_neighbors_of_prime_q",
+      "lean_statement_sha256": "209aea299a1774f90739e5718ebf2256ab06aa95a707a81d6ca6d8b8f1640a69",
+      "nonvacuous_witness": "DiophantineGraphHamiltonianObstruction.Sanity.odd_neighbors_of_prime_q_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "role": "supporting",
+      "is_main": false,
+      "informal_statement": "For every `p ≥ 2`, prime `q ∈ {2^p - 1, 2^p + 3}`, and odd `b` with `1 ≤ b ≤ 2^(p+2) + 1`, `DiophEdge q b` holds if and only if `b = q - 2` or `b = q + 2`."
+    },
+    {
+      "claim_id": "C4",
+      "lean_theorem": "DiophantineGraphHamiltonianObstruction.no_hamiltonian_path_of_prime_pair",
+      "lean_statement_sha256": "95c09f277d844e146c3997764c6fabfae33366f5442c30bdbcae7524094b175b",
+      "nonvacuous_witness": "DiophantineGraphHamiltonianObstruction.Sanity.no_hamiltonian_path_of_prime_pair_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "role": "main",
+      "is_main": true,
+      "informal_statement": "For every `p ≥ 2`, if both `2^p - 1` and `2^p + 3` are prime, then `D_N` at `N = 2^(p+2) + 1` has no Hamiltonian path (`¬ HasHamiltonianPath (2^(p+2) + 1)`)."
+    },
+    {
+      "claim_id": "C5",
+      "lean_theorem": "DiophantineGraphHamiltonianObstruction.exponent_prime_and_mod_twelve",
+      "lean_statement_sha256": "486db4904094a0d34c70d50dbec17d1e19ba66c14f501f2398db59d4fd930dec",
+      "nonvacuous_witness": "DiophantineGraphHamiltonianObstruction.Sanity.exponent_prime_and_mod_twelve_nonvacuous",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "role": "main",
+      "is_main": true,
+      "informal_statement": "For every `p > 3`, if both `2^p - 1` and `2^p + 3` are prime, then `p` is prime and `p ≡ 7 (mod 12)`."
+    },
+    {
+      "claim_id": "C6",
+      "lean_theorem": "DiophantineGraphHamiltonianObstruction.no_hamiltonian_path_17_33_513",
+      "lean_statement_sha256": "f6664ebe03eb72e98e9c28d7e5275f12b401e271b3fafa8e3b58b053d0a2e4d3",
+      "nonvacuous_witness": "",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "role": "main",
+      "is_main": true,
+      "informal_statement": "The Diophantine graphs `D_17`, `D_33`, and `D_513` (corresponding to `p = 2, 3, 7`) each have no Hamiltonian path."
+    }
+  ]
+}

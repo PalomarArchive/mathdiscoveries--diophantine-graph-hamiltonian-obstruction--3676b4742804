@@ -18,12 +18,12 @@ sources:
   - title: "No Hamiltonian Path in the Diophantine Graph D_N at N = 2^(p+2) + 1 When 2^p - 1 and 2^p + 3 Are Both Prime"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/diophantine-graph-hamiltonian-obstruction"
+    id: "https://doi.org/10.5281/zenodo.25294666"
     type: paper
-    location: "https://mathdiscoveries.org/results/diophantine-graph-hamiltonian-obstruction"
+    location: "https://doi.org/10.5281/zenodo.25294666"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion research finding. All 6 compared theorems (100% of claims, zero external barriers) are proved in pure-kernel Lean 4. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Companion research finding. All 6 compared theorems (100% of claims, zero external barriers) are proved in pure-kernel Lean 4. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/diophantine-graph-hamiltonian-obstruction."
   - title: "On Diophantine graphs"
     authors:
       - "Batta"
